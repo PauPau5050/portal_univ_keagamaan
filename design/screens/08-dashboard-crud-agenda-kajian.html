@@ -1,0 +1,519 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelola Agenda Kajian — Panel Admin UIN Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="758f0cd306367833===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-brand': '#065F46',
+        'on-emerald-brand': '#FFFFFF',
+        'warm-gold': '#D97706',
+        'on-warm-gold': '#181C1A',
+        'warm-gold-soft': '#FEF3C7',
+        'on-warm-gold-soft': '#78350F',
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#065F46',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D1FAE5',
+        'light-on-primary-container': '#064E3B',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4D2600',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0F172A',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#8BD6B6',
+        'dark-on-primary': '#003828',
+        'dark-primary-container': '#065F46',
+        'dark-on-primary-container': '#D1FAE5',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#904D00',
+        'dark-on-secondary-container': '#FFEDE3',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#1E293B',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#334155',
+        'dark-surface-container-high': '#475569',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Sidebar Kiri Hijau Zamrud Tua -->
+    <aside class="lg:w-64 bg-emerald-brand text-on-emerald-brand flex flex-col justify-between shrink-0">
+      <div class="flex flex-col">
+        <!-- Brand Header -->
+        <div class="px-5 py-5 border-b border-on-emerald-brand/15 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-9 h-9 rounded-md bg-on-emerald-brand/15 flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg text-on-emerald-brand" aria-hidden="true">school</span>
+            </div>
+            <div class="flex flex-col min-w-0">
+              <span class="font-title text-title-md text-on-emerald-brand leading-tight" data-design-text-token="title-md">Panel Admin</span>
+              <span class="font-label text-label-sm text-on-emerald-brand/75" data-design-text-token="label-sm">UIN Nusantara</span>
+            </div>
+          </div>
+          <button id="sidebar-toggle" type="button" aria-label="Buka menu admin" class="lg:hidden w-9 h-9 rounded bg-on-emerald-brand/15 flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+
+        <!-- Menu Navigasi Sidebar -->
+        <nav id="admin-nav" aria-label="Navigasi Admin" class="hidden lg:flex flex-col gap-1 p-3">
+          <a href="#dashboard" class="flex items-center gap-3 px-3.5 py-2.5 rounded font-label text-label-lg text-on-emerald-brand/80 hover:bg-on-emerald-brand/10 transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="#berita" class="flex items-center gap-3 px-3.5 py-2.5 rounded font-label text-label-lg text-on-emerald-brand/80 hover:bg-on-emerald-brand/10 transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">newspaper</span>
+            <span data-design-text-token="label-lg">Berita</span>
+          </a>
+          <a href="#pengumuman" class="flex items-center gap-3 px-3.5 py-2.5 rounded font-label text-label-lg text-on-emerald-brand/80 hover:bg-on-emerald-brand/10 transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">campaign</span>
+            <span data-design-text-token="label-lg">Pengumuman</span>
+          </a>
+          <a href="#prodi" class="flex items-center gap-3 px-3.5 py-2.5 rounded font-label text-label-lg text-on-emerald-brand/80 hover:bg-on-emerald-brand/10 transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-lg">Program Studi</span>
+          </a>
+          <a href="#fasilitas" class="flex items-center gap-3 px-3.5 py-2.5 rounded font-label text-label-lg text-on-emerald-brand/80 hover:bg-on-emerald-brand/10 transition-colors">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">apartment</span>
+            <span data-design-text-token="label-lg">Fasilitas</span>
+          </a>
+          <a href="#agenda" aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded bg-light-surface text-light-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">event_note</span>
+            <span data-design-text-token="label-lg">Agenda Kajian</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Logout -->
+      <div class="hidden lg:block p-3 border-t border-on-emerald-brand/15">
+        <a href="#logout" class="flex items-center gap-3 px-3.5 py-2.5 rounded font-label text-label-lg text-on-emerald-brand/85 hover:bg-on-emerald-brand/10 transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-lg">Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Area Konten Kanan -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Bar -->
+      <header class="bg-light-surface border-b border-light-outline-variant px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex flex-col gap-0.5">
+          <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Kelola Agenda Kajian</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Manajemen jadwal kajian rutin, seminar, dan peringatan hari besar Islam.</p>
+        </div>
+
+        <!-- COMPONENT: button-accent -->
+        <button id="btn-tambah-agenda" data-component-id="button-accent" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-warm-gold text-on-warm-gold font-label text-label-lg hover:opacity-90 transition-opacity duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+          <span data-design-text-token="label-lg">Tambah Agenda</span>
+        </button>
+      </header>
+
+      <main class="flex-1 p-6 flex flex-col gap-6">
+        <!-- 3 Kartu Statistik Kecil -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <article class="bg-light-surface border border-light-outline-variant rounded-lg p-5 flex items-center justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">Total Agenda</span>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">18</span>
+            </div>
+            <div class="w-11 h-11 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">event_note</span>
+            </div>
+          </article>
+
+          <article class="bg-light-surface border border-light-outline-variant rounded-lg p-5 flex items-center justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">Mendatang</span>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">9</span>
+            </div>
+            <div class="w-11 h-11 rounded-md bg-success-container text-on-success-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">upcoming</span>
+            </div>
+          </article>
+
+          <article class="bg-light-surface border border-light-outline-variant rounded-lg p-5 flex items-center justify-between gap-4">
+            <div class="flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">Selesai</span>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">7</span>
+            </div>
+            <div class="w-11 h-11 rounded-md bg-light-surface-container text-light-on-surface-variant flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">task_alt</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Bar Pencarian & Filter Status -->
+        <div class="bg-light-surface border border-light-outline-variant rounded-lg p-4 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+          <div class="relative flex-1 max-w-md">
+            <span class="material-symbols-outlined text-title-md text-light-outline absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="admin-search" type="search" aria-label="Cari agenda kajian" placeholder="Cari judul kajian atau pemateri..." class="w-full pl-10 pr-4 py-2 rounded border border-light-outline-variant bg-light-background font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-light-primary">
+          </div>
+
+          <div class="flex items-center gap-3">
+            <label for="admin-status-filter" class="font-label text-label-sm text-light-on-surface-variant shrink-0" data-design-text-token="label-sm">Status:</label>
+            <select id="admin-status-filter" class="px-3.5 py-2 rounded border border-light-outline-variant bg-light-background font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              <option value="Semua">Semua Status</option>
+              <option value="Mendatang">Mendatang</option>
+              <option value="Berlangsung">Berlangsung</option>
+              <option value="Selesai">Selesai</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Tabel Data CRUD religious_events -->
+        <div class="bg-light-surface border border-light-outline-variant rounded-lg overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <th class="px-4 py-3.5 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">No</th>
+                  <th class="px-4 py-3.5 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Judul Kajian</th>
+                  <th class="px-4 py-3.5 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Pemateri</th>
+                  <th class="px-4 py-3.5 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Kategori</th>
+                  <th class="px-4 py-3.5 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Tanggal &amp; Jam</th>
+                  <th class="px-4 py-3.5 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Lokasi</th>
+                  <th class="px-4 py-3.5 font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Status</th>
+                  <th class="px-4 py-3.5 font-label text-label-sm text-light-on-surface-variant text-right" data-design-text-token="label-sm">Aksi</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr class="hover:bg-light-surface-container-low transition-colors">
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">1</td>
+                  <td class="px-4 py-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tafsir Tematik: Etika Keilmuan</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Ustadz Dr. H. Ridwan Kamil, Lc.</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kajian Rutin</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">28 Des 2026 • 09.00</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Masjid Kampus</td>
+                  <td class="px-4 py-4">
+                    <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-warm-gold-soft text-on-warm-gold-soft font-label text-label-sm" data-design-text-token="label-sm">Berlangsung</span>
+                  </td>
+                  <td class="px-4 py-4">
+                    <div class="flex items-center justify-end gap-2">
+                      <button type="button" class="btn-edit inline-flex items-center gap-1 px-3 py-1.5 rounded border border-light-primary/30 bg-light-surface text-light-primary font-label text-label-sm hover:bg-light-primary-container transition-colors">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">edit</span>
+                        <span data-design-text-token="label-sm">Edit</span>
+                      </button>
+                      <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-error/30 bg-light-surface text-error font-label text-label-sm hover:bg-light-surface-container transition-colors">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">delete</span>
+                        <span data-design-text-token="label-sm">Hapus</span>
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-light-surface-container-low transition-colors">
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">2</td>
+                  <td class="px-4 py-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Seminar Ekonomi Syariah &amp; Fintech</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Prof. Dr. Hj. Siti Aminah, M.E.</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Seminar</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">04 Jan 2027 • 13.00</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Auditorium Utama</td>
+                  <td class="px-4 py-4">
+                    <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Mendatang</span>
+                  </td>
+                  <td class="px-4 py-4">
+                    <div class="flex items-center justify-end gap-2">
+                      <button type="button" class="btn-edit inline-flex items-center gap-1 px-3 py-1.5 rounded border border-light-primary/30 bg-light-surface text-light-primary font-label text-label-sm hover:bg-light-primary-container transition-colors">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">edit</span>
+                        <span data-design-text-token="label-sm">Edit</span>
+                      </button>
+                      <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-error/30 bg-light-surface text-error font-label text-label-sm hover:bg-light-surface-container transition-colors">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">delete</span>
+                        <span data-design-text-token="label-sm">Hapus</span>
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-light-surface-container-low transition-colors">
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">3</td>
+                  <td class="px-4 py-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Peringatan Isra Mi&#39;raj &amp; Doa Bersama</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">KH. M. Luthfi Hakim, M.A.</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Peringatan Hari Besar</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">16 Jan 2027 • 19.30</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Masjid Kampus</td>
+                  <td class="px-4 py-4">
+                    <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Mendatang</span>
+                  </td>
+                  <td class="px-4 py-4">
+                    <div class="flex items-center justify-end gap-2">
+                      <button type="button" class="btn-edit inline-flex items-center gap-1 px-3 py-1.5 rounded border border-light-primary/30 bg-light-surface text-light-primary font-label text-label-sm hover:bg-light-primary-container transition-colors">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">edit</span>
+                        <span data-design-text-token="label-sm">Edit</span>
+                      </button>
+                      <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-error/30 bg-light-surface text-error font-label text-label-sm hover:bg-light-surface-container transition-colors">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">delete</span>
+                        <span data-design-text-token="label-sm">Hapus</span>
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-light-surface-container-low transition-colors">
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">4</td>
+                  <td class="px-4 py-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kuliah Umum Fiqih Muamalah</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dr. H. Farhan Mubarok, M.H.I.</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Seminar</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">22 Jan 2027 • 10.00</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Online (Zoom)</td>
+                  <td class="px-4 py-4">
+                    <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Mendatang</span>
+                  </td>
+                  <td class="px-4 py-4">
+                    <div class="flex items-center justify-end gap-2">
+                      <button type="button" class="btn-edit inline-flex items-center gap-1 px-3 py-1.5 rounded border border-light-primary/30 bg-light-surface text-light-primary font-label text-label-sm hover:bg-light-primary-container transition-colors">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">edit</span>
+                        <span data-design-text-token="label-sm">Edit</span>
+                      </button>
+                      <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-error/30 bg-light-surface text-error font-label text-label-sm hover:bg-light-surface-container transition-colors">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">delete</span>
+                        <span data-design-text-token="label-sm">Hapus</span>
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+
+                <tr class="hover:bg-light-surface-container-low transition-colors">
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">5</td>
+                  <td class="px-4 py-4 font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kajian Kitab Adabul &#39;Alim</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Ustadz Ahmad Syauqi, M.Pd.I.</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kajian Rutin</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">21 Des 2026 • 16.00</td>
+                  <td class="px-4 py-4 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Masjid Kampus</td>
+                  <td class="px-4 py-4">
+                    <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm" data-design-text-token="label-sm">Selesai</span>
+                  </td>
+                  <td class="px-4 py-4">
+                    <div class="flex items-center justify-end gap-2">
+                      <button type="button" class="btn-edit inline-flex items-center gap-1 px-3 py-1.5 rounded border border-light-primary/30 bg-light-surface text-light-primary font-label text-label-sm hover:bg-light-primary-container transition-colors">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">edit</span>
+                        <span data-design-text-token="label-sm">Edit</span>
+                      </button>
+                      <button type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded border border-error/30 bg-light-surface text-error font-label text-label-sm hover:bg-light-surface-container transition-colors">
+                        <span class="material-symbols-outlined text-label-lg" aria-hidden="true">delete</span>
+                        <span data-design-text-token="label-sm">Hapus</span>
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <!-- Modal Tambah / Edit Agenda Kajian (Interaktif saat tombol diklik) -->
+    <div id="agenda-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title" class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-4">
+      <div class="bg-light-surface border border-light-outline-variant rounded-xl w-full max-w-2xl p-6 flex flex-col gap-5 max-h-[90vh] overflow-y-auto">
+        <div class="flex items-center justify-between pb-3 border-b border-light-outline-variant">
+          <h2 id="modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Tambah / Edit Agenda Kajian</h2>
+          <button id="btn-close-modal" type="button" aria-label="Tutup modal" class="w-8 h-8 rounded flex items-center justify-center text-light-outline hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form class="grid grid-cols-1 sm:grid-cols-2 gap-4" onsubmit="return false;">
+          <div class="sm:col-span-2 flex flex-col gap-1.5">
+            <label for="f-judul" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Judul Kajian</label>
+            <input id="f-judul" type="text" placeholder="Contoh: Seminar Nasional Ekonomi Syariah" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-background font-body text-body-md text-light-on-surface">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="f-pemateri" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Pemateri</label>
+            <input id="f-pemateri" type="text" placeholder="Nama ustadz atau narasumber" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-background font-body text-body-md text-light-on-surface">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="f-kategori" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Kategori</label>
+            <select id="f-kategori" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-background font-body text-body-md text-light-on-surface">
+              <option value="Kajian Rutin">Kajian Rutin</option>
+              <option value="Seminar">Seminar</option>
+              <option value="Peringatan Hari Besar">Peringatan Hari Besar</option>
+            </select>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="f-tanggal" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Tanggal</label>
+            <input id="f-tanggal" type="date" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-background font-body text-body-md text-light-on-surface tabular-nums">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="f-jam" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Jam Mulai</label>
+            <input id="f-jam" type="time" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-background font-body text-body-md text-light-on-surface tabular-nums">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="f-lokasi" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Lokasi</label>
+            <input id="f-lokasi" type="text" placeholder="Masjid Kampus / Auditorium / Zoom" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-background font-body text-body-md text-light-on-surface">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="f-status" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Status</label>
+            <select id="f-status" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-background font-body text-body-md text-light-on-surface">
+              <option value="upcoming">Mendatang (upcoming)</option>
+              <option value="ongoing">Berlangsung (ongoing)</option>
+              <option value="completed">Selesai (completed)</option>
+            </select>
+          </div>
+
+          <div class="sm:col-span-2 flex flex-col gap-1.5">
+            <label for="f-deskripsi" class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Deskripsi</label>
+            <textarea id="f-deskripsi" rows="3" placeholder="Tuliskan ringkasan materi dan informasi peserta..." class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-background font-body text-body-md text-light-on-surface"></textarea>
+          </div>
+
+          <div class="sm:col-span-2 pt-3 border-t border-light-outline-variant flex items-center justify-end gap-3">
+            <button id="btn-batal-modal" type="button" class="px-5 py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-lg hover:bg-light-surface-container">
+              <span data-design-text-token="label-lg">Batal</span>
+            </button>
+            <button id="btn-simpan-modal" type="submit" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90">
+              <span data-design-text-token="label-lg">Simpan</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var modal = document.getElementById('agenda-modal');
+      var btnAdd = document.getElementById('btn-tambah-agenda');
+      var btnClose = document.getElementById('btn-close-modal');
+      var btnCancel = document.getElementById('btn-batal-modal');
+      var btnSave = document.getElementById('btn-simpan-modal');
+      var editBtns = document.querySelectorAll('.btn-edit');
+
+      function openModal() { modal.removeAttribute('hidden'); }
+      function closeModal() { modal.setAttribute('hidden', ''); }
+
+      if (btnAdd) btnAdd.addEventListener('click', openModal);
+      if (btnClose) btnClose.addEventListener('click', closeModal);
+      if (btnCancel) btnCancel.addEventListener('click', closeModal);
+      if (btnSave) btnSave.addEventListener('click', closeModal);
+      editBtns.forEach(function (btn) { btn.addEventListener('click', openModal); });
+
+      var sidebarToggle = document.getElementById('sidebar-toggle');
+      var adminNav = document.getElementById('admin-nav');
+      if (sidebarToggle && adminNav) {
+        sidebarToggle.addEventListener('click', function () {
+          adminNav.classList.toggle('hidden');
+          adminNav.classList.toggle('flex');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

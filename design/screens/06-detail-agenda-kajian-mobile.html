@@ -1,0 +1,372 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Agenda Kajian (Mobile) — Universitas Islam Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="758f0cd306367833===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-brand': '#065F46',
+        'on-emerald-brand': '#FFFFFF',
+        'warm-gold': '#D97706',
+        'on-warm-gold': '#181C1A',
+        'warm-gold-soft': '#FEF3C7',
+        'on-warm-gold-soft': '#78350F',
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#065F46',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D1FAE5',
+        'light-on-primary-container': '#064E3B',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4D2600',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0F172A',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#8BD6B6',
+        'dark-on-primary': '#003828',
+        'dark-primary-container': '#065F46',
+        'dark-on-primary-container': '#D1FAE5',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#904D00',
+        'dark-on-secondary-container': '#FFEDE3',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#1E293B',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#334155',
+        'dark-surface-container-high': '#475569',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Navbar Sticky Mobile (identik dengan Beranda & Agenda Mobile) -->
+    <header class="sticky top-0 z-50 bg-light-surface border-b border-light-outline-variant">
+      <div class="px-4 h-16 flex items-center justify-between gap-2">
+        <a href="#beranda" class="flex items-center gap-2.5 min-w-0">
+          <div class="w-9 h-9 rounded-md bg-emerald-brand text-on-emerald-brand flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+          </div>
+          <span class="font-title text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md">UIN Nusantara</span>
+        </a>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 h-9 rounded bg-light-primary text-light-on-primary font-label text-label-sm hover:opacity-90 transition-opacity duration-state-change">
+            <span data-design-text-token="label-sm">Login Admin</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" aria-label="Navigasi mobile" hidden class="border-t border-light-outline-variant bg-light-surface px-4 py-3 flex flex-col gap-2">
+        <a href="#beranda" class="py-2 font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Beranda</a>
+        <a href="#sambutan" class="py-2 font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Profil</a>
+        <a href="#prodi" class="py-2 font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Program Studi</a>
+        <a href="#fasilitas" class="py-2 font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Fasilitas</a>
+        <a href="#agenda" class="py-2 font-label text-label-lg text-light-primary" aria-current="page" data-design-text-token="label-lg">Agenda Kajian</a>
+        <a href="#berita" class="py-2 font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Berita</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- 1. Breadcrumb & 2. Banner Header -->
+      <section class="bg-light-surface border-b border-light-outline-variant px-4 py-6 flex flex-col gap-4">
+        <nav aria-label="Breadcrumb">
+          <ol class="flex flex-wrap items-center gap-1.5 font-label text-label-sm text-light-on-surface-variant">
+            <li><a href="#beranda" data-design-text-token="label-sm">Beranda</a></li>
+            <li aria-hidden="true"><span class="material-symbols-outlined text-title-md text-light-outline">chevron_right</span></li>
+            <li><a href="#agenda" data-design-text-token="label-sm">Agenda Kajian</a></li>
+            <li aria-hidden="true"><span class="material-symbols-outlined text-title-md text-light-outline">chevron_right</span></li>
+            <li aria-current="page" class="text-light-primary"><span data-design-text-token="label-sm">Detail Kajian</span></li>
+          </ol>
+        </nav>
+
+        <div class="bg-emerald-brand text-on-emerald-brand rounded-lg p-5 flex flex-col gap-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-on-emerald-brand/15 text-on-emerald-brand font-label text-label-sm" data-design-text-token="label-sm">Seminar</span>
+            <span role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+              <span data-design-text-token="label-sm">Mendatang</span>
+            </span>
+          </div>
+          <h1 class="font-headline text-headline-lg-mobile text-on-emerald-brand text-balance" data-design-text-token="headline-lg-mobile">
+            Seminar Nasional Ekonomi Syariah &amp; Fintech Halal
+          </h1>
+          <p class="font-body text-body-sm text-on-emerald-brand/90 text-pretty" data-design-text-token="body-sm">
+            Mengulas peran teknologi finansial syariah dalam mendorong inklusi ekonomi umat dan tata kelola keuangan digital sesuai maqashid syariah.
+          </p>
+        </div>
+      </section>
+
+      <!-- 3. Konten Utama & Sidebar Jadwal (menumpuk rapi di mobile) -->
+      <section class="px-4 py-6 flex flex-col gap-5">
+
+        <!-- Kartu Info Jadwal (Ringkas di atas / mudah diakses di mobile) -->
+        <aside class="bg-light-surface border border-light-outline-variant rounded-lg p-5 flex flex-col gap-4">
+          <div class="pb-3 border-b border-light-outline-variant flex items-center justify-between">
+            <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Informasi Jadwal</h2>
+            <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">event_available</span>
+          </div>
+
+          <dl class="flex flex-col gap-3.5">
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+              </div>
+              <div class="flex flex-col">
+                <dt class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">Pemateri / Ustadz</dt>
+                <dd class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Prof. Dr. Hj. Siti Aminah, M.E.</dd>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_today</span>
+              </div>
+              <div class="flex flex-col">
+                <dt class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">Tanggal Pelaksanaan</dt>
+                <dd class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Senin, 04 Januari 2027</dd>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">schedule</span>
+              </div>
+              <div class="flex flex-col">
+                <dt class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">Jam Mulai</dt>
+                <dd class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">13.00 – 15.30 WIB</dd>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <div class="w-8 h-8 rounded-md bg-warm-gold-soft text-on-warm-gold-soft flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+              </div>
+              <div class="flex flex-col">
+                <dt class="font-label text-label-sm text-light-outline" data-design-text-token="label-sm">Lokasi / Link Online</dt>
+                <dd class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Auditorium Utama Gedung A</dd>
+                <dd class="font-body text-body-sm text-light-primary" data-design-text-token="body-sm">Live: YouTube UIN Nusantara</dd>
+              </div>
+            </div>
+          </dl>
+
+          <a href="#agenda" class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded border border-light-primary text-light-primary bg-light-surface font-label text-label-lg mt-1">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-lg">Kembali ke Daftar Agenda</span>
+          </a>
+        </aside>
+
+        <!-- Deskripsi Lengkap Kegiatan -->
+        <article class="bg-light-surface border border-light-outline-variant rounded-lg p-5 flex flex-col gap-3">
+          <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Deskripsi Kegiatan</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Seminar Nasional ini diselenggarakan oleh Fakultas Ekonomi &amp; Bisnis Islam bekerja sama dengan Pusat Kajian Muamalah Universitas Islam Nusantara untuk membahas inovasi layanan keuangan digital berbasis syariah.
+          </p>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Kegiatan ini mengupas landasan fiqih muamalah, regulasi fintech syariah di Indonesia, serta peluang riset dan karier di industri ekonomi halal global.
+          </p>
+        </article>
+
+        <!-- Topik Bahasan -->
+        <article class="bg-light-surface border border-light-outline-variant rounded-lg p-5 flex flex-col gap-3">
+          <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Topik Bahasan</h2>
+          <ul class="flex flex-col gap-3">
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-light-primary text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Transformasi Digital Perbankan dan Fintech Syariah</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-light-primary text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Kepatuhan Syariah (Sharia Compliance) Transaksi Elektronik</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="material-symbols-outlined text-light-primary text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pemberdayaan UMKM Halal melalui Wakaf Produktif</span>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Informasi Tambahan Peserta -->
+        <article class="bg-light-surface border border-light-outline-variant rounded-lg p-5 flex flex-col gap-3">
+          <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Informasi Tambahan Peserta</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Terbuka untuk mahasiswa, dosen, dan masyarakat umum tanpa biaya pendaftaran. Peserta yang mengisi daftar hadir memperoleh e-sertifikat dan materi kajian.
+          </p>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+            Kontak panitia: <span class="font-label text-label-sm text-light-primary">kajian@uin-nusantara.ac.id</span>
+          </p>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- Footer Lengkap Hijau Zamrud Tua (identik dengan Beranda & Agenda Mobile) -->
+    <footer class="bg-emerald-brand text-on-emerald-brand px-4 py-10 flex flex-col gap-8">
+      <div class="flex flex-col gap-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-md bg-on-emerald-brand/15 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg text-on-emerald-brand" aria-hidden="true">school</span>
+          </div>
+          <span class="font-title text-title-md text-on-emerald-brand" data-design-text-token="title-md">Universitas Islam Nusantara</span>
+        </div>
+        <p class="font-body text-body-sm text-on-emerald-brand/85 text-balance" data-design-text-token="body-sm">
+          Perguruan tinggi Islam modern yang mengintegrasikan keunggulan akademik, riset ilmiah, dan pembinaan akhlak mulia.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title text-title-md text-on-emerald-brand" data-design-text-token="title-md">Kontak &amp; Alamat</h3>
+        <p class="font-body text-body-sm text-on-emerald-brand/85" data-design-text-token="body-sm">Jl. Soekarno-Hatta No. 530, Buahbatu, Bandung 40286</p>
+        <p class="font-body text-body-sm text-on-emerald-brand/85" data-design-text-token="body-sm">info@uin-nusantara.ac.id • (022) 7509-655</p>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="#instagram" aria-label="Instagram" class="w-9 h-9 rounded-full bg-on-emerald-brand/15 flex items-center justify-center">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5a4.25 4.25 0 0 0 4.25 4.25h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5a4.25 4.25 0 0 0-4.25-4.25h-8.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm5.25-2.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"></path></svg>
+        </a>
+        <a href="#youtube" aria-label="YouTube" class="w-9 h-9 rounded-full bg-on-emerald-brand/15 flex items-center justify-center">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.94C17.93 4.8 12 4.8 12 4.8s-5.93 0-7.64.45A2.75 2.75 0 0 0 2.42 7.2 28.7 28.7 0 0 0 2 12a28.7 28.7 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.94c1.71.45 7.64.45 7.64.45s5.93 0 7.64-.45a2.75 2.75 0 0 0 1.94-1.94A28.7 28.7 0 0 0 22 12a28.7 28.7 0 0 0-.42-4.81ZM10 15.2V8.8l5.5 3.2-5.5 3.2Z"></path></svg>
+        </a>
+        <a href="#linkedin" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-on-emerald-brand/15 flex items-center justify-center">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14Zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75ZM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68Zm1.39 9.94v-8.37H5.5v8.37h2.77Z"></path></svg>
+        </a>
+      </div>
+
+      <div class="pt-4 border-t border-on-emerald-brand/20">
+        <p class="font-body text-body-sm text-on-emerald-brand/80" data-design-text-token="body-sm">2026 Universitas Islam Nusantara</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var nav = document.getElementById('mobile-nav');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function () {
+        var isHidden = nav.hasAttribute('hidden');
+        if (isHidden) {
+          nav.removeAttribute('hidden');
+          btn.setAttribute('aria-expanded', 'true');
+        } else {
+          nav.setAttribute('hidden', '');
+          btn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>

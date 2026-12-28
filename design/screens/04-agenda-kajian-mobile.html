@@ -1,0 +1,523 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda Kajian (Mobile) — Universitas Islam Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="758f0cd306367833===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-brand': '#065F46',
+        'on-emerald-brand': '#FFFFFF',
+        'warm-gold': '#D97706',
+        'on-warm-gold': '#181C1A',
+        'warm-gold-soft': '#FEF3C7',
+        'on-warm-gold-soft': '#78350F',
+        'success': '#047857',
+        'on-success': '#FFFFFF',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#064E3B',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#065F46',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D1FAE5',
+        'light-on-primary-container': '#064E3B',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4D2600',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0F172A',
+        'light-surface-container-low': '#F8FAFC',
+        'light-surface-container': '#F1F5F9',
+        'light-surface-container-high': '#E2E8F0',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#8BD6B6',
+        'dark-on-primary': '#003828',
+        'dark-primary-container': '#065F46',
+        'dark-on-primary-container': '#D1FAE5',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#904D00',
+        'dark-on-secondary-container': '#FFEDE3',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#1E293B',
+        'dark-on-surface': '#F8FAFC',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#334155',
+        'dark-surface-container-high': '#475569',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- 1. Navbar Sticky Mobile (identik dengan Beranda Mobile) -->
+    <header class="sticky top-0 z-50 bg-light-surface border-b border-light-outline-variant">
+      <div class="px-4 h-16 flex items-center justify-between gap-2">
+        <a href="#beranda" class="flex items-center gap-2.5 min-w-0">
+          <div class="w-9 h-9 rounded-md bg-emerald-brand text-on-emerald-brand flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+          </div>
+          <span class="font-title text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md">UIN Nusantara</span>
+        </a>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 h-9 rounded bg-light-primary text-light-on-primary font-label text-label-sm hover:opacity-90 transition-opacity duration-state-change">
+            <span data-design-text-token="label-sm">Login Admin</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-surface border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" aria-label="Navigasi mobile" hidden class="border-t border-light-outline-variant bg-light-surface px-4 py-3 flex flex-col gap-2">
+        <a href="#beranda" class="py-2 font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Beranda</a>
+        <a href="#sambutan" class="py-2 font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Profil</a>
+        <a href="#prodi" class="py-2 font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Program Studi</a>
+        <a href="#fasilitas" class="py-2 font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Fasilitas</a>
+        <a href="#agenda" class="py-2 font-label text-label-lg text-light-primary" aria-current="page" data-design-text-token="label-lg">Agenda Kajian</a>
+        <a href="#berita" class="py-2 font-label text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">Berita</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- 2. Header Halaman Singkat -->
+      <section class="bg-light-surface border-b border-light-outline-variant px-4 py-8">
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center gap-2 text-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">event_note</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Portal Dakwah &amp; Akademik</span>
+          </div>
+          <h1 class="font-headline text-headline-lg-mobile text-light-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+            Agenda Kajian &amp; Jadwal Kegiatan
+          </h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Jadwal kajian keislaman rutin, seminar ilmiah, dan peringatan hari besar Islam di lingkungan kampus.
+          </p>
+        </div>
+      </section>
+
+      <!-- 3. Filter & 4. Daftar Agenda Kajian -->
+      <section class="px-4 py-6 flex flex-col gap-5">
+        <!-- Search & Filter Bar -->
+        <div class="bg-light-surface border border-light-outline-variant rounded-lg p-4 flex flex-col gap-3">
+          <div class="relative">
+            <span class="material-symbols-outlined text-title-md text-light-outline absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="search-agenda" type="search" aria-label="Cari judul atau pemateri" placeholder="Cari judul atau pemateri..." class="w-full pl-10 pr-3 py-2.5 rounded border border-light-outline-variant bg-light-background font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-light-primary">
+          </div>
+
+          <div class="grid grid-cols-1 gap-3">
+            <select id="filter-kategori" aria-label="Filter kategori" class="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-background font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              <option value="Semua">Semua Kategori</option>
+              <option value="Kajian Rutin">Kajian Rutin</option>
+              <option value="Seminar">Seminar</option>
+              <option value="Peringatan Hari Besar">Peringatan Hari Besar</option>
+            </select>
+
+            <select id="filter-status" aria-label="Filter status" class="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-background font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              <option value="Semua">Semua Status</option>
+              <option value="Mendatang">Mendatang</option>
+              <option value="Berlangsung">Berlangsung</option>
+              <option value="Selesai">Selesai</option>
+            </select>
+          </div>
+
+          <input id="filter-tanggal" type="date" aria-label="Filter tanggal" class="w-full px-3 py-2.5 rounded border border-light-outline-variant bg-light-background font-body text-body-sm text-light-on-surface focus:border-light-primary focus:ring-light-primary tabular-nums">
+        </div>
+
+        <p id="agenda-count" class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+          Menampilkan 6 agenda kajian
+        </p>
+
+        <!-- Grid 1 Kolom Mobile -->
+        <div class="grid grid-cols-1 gap-4">
+          <!-- Kartu 1 -->
+          <article data-kategori="Kajian Rutin" data-status="Berlangsung" data-tanggal="2026-12-28" data-search="Tafsir Tematik Etika Keilmuan dalam Al-Qur&#39;an Ustadz Dr. H. Ridwan Kamil" class="agenda-card bg-light-surface border border-light-outline-variant rounded-lg p-4 flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Kajian Rutin</span>
+              <span role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-warm-gold-soft text-on-warm-gold-soft font-label text-label-sm">
+                <span class="w-1.5 h-1.5 rounded-full bg-warm-gold" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm">Berlangsung</span>
+              </span>
+            </div>
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tafsir Tematik: Etika Keilmuan dalam Al-Qur&#39;an</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Ustadz Dr. H. Ridwan Kamil, Lc.</p>
+            <div class="flex flex-col gap-1.5 text-light-on-surface-variant">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">schedule</span>
+                <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">28 Des 2026 • 09.00 – 11.00 WIB</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">location_on</span>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">Masjid Kampus Al-Hikmah</span>
+              </div>
+            </div>
+            <a href="#detail-1" class="inline-flex items-center justify-center gap-1.5 w-full px-4 py-2.5 rounded border border-light-primary text-light-primary font-label text-label-lg mt-1">
+              <span data-design-text-token="label-lg">Lihat Detail</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- Kartu 2 -->
+          <article data-kategori="Seminar" data-status="Mendatang" data-tanggal="2027-01-04" data-search="Seminar Nasional Ekonomi Syariah Fintech Halal Prof. Dr. Hj. Siti Aminah" class="agenda-card bg-light-surface border border-light-outline-variant rounded-lg p-4 flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Seminar</span>
+              <span role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                <span data-design-text-token="label-sm">Mendatang</span>
+              </span>
+            </div>
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Seminar Nasional Ekonomi Syariah &amp; Fintech Halal</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Prof. Dr. Hj. Siti Aminah, M.E.</p>
+            <div class="flex flex-col gap-1.5 text-light-on-surface-variant">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">schedule</span>
+                <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">04 Jan 2027 • 13.00 – 15.30 WIB</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">location_on</span>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">Auditorium Utama Gedung A</span>
+              </div>
+            </div>
+            <a href="#detail-2" class="inline-flex items-center justify-center gap-1.5 w-full px-4 py-2.5 rounded border border-light-primary text-light-primary font-label text-label-lg mt-1">
+              <span data-design-text-token="label-lg">Lihat Detail</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- Kartu 3 -->
+          <article data-kategori="Peringatan Hari Besar" data-status="Mendatang" data-tanggal="2027-01-16" data-search="Peringatan Isra Mi&#39;raj Doa Bersama Sivitas KH. M. Luthfi Hakim" class="agenda-card bg-light-surface border border-light-outline-variant rounded-lg p-4 flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Peringatan Hari Besar</span>
+              <span role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                <span data-design-text-token="label-sm">Mendatang</span>
+              </span>
+            </div>
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Peringatan Isra Mi&#39;raj &amp; Doa Bersama Sivitas</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">KH. M. Luthfi Hakim, M.A.</p>
+            <div class="flex flex-col gap-1.5 text-light-on-surface-variant">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">schedule</span>
+                <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">16 Jan 2027 • 19.30 – 21.30 WIB</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">location_on</span>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">Masjid Kampus Al-Hikmah</span>
+              </div>
+            </div>
+            <a href="#detail-3" class="inline-flex items-center justify-center gap-1.5 w-full px-4 py-2.5 rounded border border-light-primary text-light-primary font-label text-label-lg mt-1">
+              <span data-design-text-token="label-lg">Lihat Detail</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- Kartu 4 -->
+          <article data-kategori="Seminar" data-status="Mendatang" data-tanggal="2027-01-22" data-search="Kuliah Umum Fiqih Muamalah Kontemporer Dr. H. Farhan Mubarok Online" class="agenda-card bg-light-surface border border-light-outline-variant rounded-lg p-4 flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Seminar</span>
+              <span role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                <span data-design-text-token="label-sm">Mendatang</span>
+              </span>
+            </div>
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kuliah Umum: Fiqih Muamalah Kontemporer</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dr. H. Farhan Mubarok, M.H.I.</p>
+            <div class="flex flex-col gap-1.5 text-light-on-surface-variant">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">schedule</span>
+                <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">22 Jan 2027 • 10.00 – 12.00 WIB</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">videocam</span>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">Online (Zoom &amp; YouTube)</span>
+              </div>
+            </div>
+            <a href="#detail-4" class="inline-flex items-center justify-center gap-1.5 w-full px-4 py-2.5 rounded border border-light-primary text-light-primary font-label text-label-lg mt-1">
+              <span data-design-text-token="label-lg">Lihat Detail</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- Kartu 5 -->
+          <article data-kategori="Kajian Rutin" data-status="Selesai" data-tanggal="2026-12-21" data-search="Kajian Kitab Adabul Alim wal Mutaallim Ustadz Ahmad Syauqi" class="agenda-card bg-light-surface border border-light-outline-variant rounded-lg p-4 flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Kajian Rutin</span>
+              <span role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">
+                <span data-design-text-token="label-sm">Selesai</span>
+              </span>
+            </div>
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Kajian Kitab Adabul &#39;Alim wal Muta&#39;allim</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Ustadz Ahmad Syauqi, M.Pd.I.</p>
+            <div class="flex flex-col gap-1.5 text-light-on-surface-variant">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">schedule</span>
+                <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">21 Des 2026 • 16.00 – 17.30 WIB</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">location_on</span>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">Masjid Kampus Al-Hikmah</span>
+              </div>
+            </div>
+            <a href="#detail-5" class="inline-flex items-center justify-center gap-1.5 w-full px-4 py-2.5 rounded border border-light-primary text-light-primary font-label text-label-lg mt-1">
+              <span data-design-text-token="label-lg">Lihat Detail</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- Kartu 6 -->
+          <article data-kategori="Kajian Rutin" data-status="Selesai" data-tanggal="2026-12-14" data-search="Tahsinul Qiraah Bimbingan Tajwid Ustadzah Hj. Nurul Hidayah Online" class="agenda-card bg-light-surface border border-light-outline-variant rounded-lg p-4 flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm">Kajian Rutin</span>
+              <span role="status" class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">
+                <span data-design-text-token="label-sm">Selesai</span>
+              </span>
+            </div>
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tahsinul Qira&#39;ah &amp; Bimbingan Tajwid</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Ustadzah Hj. Nurul Hidayah, M.Ag.</p>
+            <div class="flex flex-col gap-1.5 text-light-on-surface-variant">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">schedule</span>
+                <span class="font-body text-body-sm tabular-nums" data-design-text-token="body-sm">14 Des 2026 • 07.30 – 09.00 WIB</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">videocam</span>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">Online (Zoom)</span>
+              </div>
+            </div>
+            <a href="#detail-6" class="inline-flex items-center justify-center gap-1.5 w-full px-4 py-2.5 rounded border border-light-primary text-light-primary font-label text-label-lg mt-1">
+              <span data-design-text-token="label-lg">Lihat Detail</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+
+        <div id="empty-state" hidden class="bg-light-surface border border-light-outline-variant rounded-lg p-8 text-center flex flex-col items-center gap-2">
+          <span class="material-symbols-outlined text-headline-md text-light-outline" aria-hidden="true">event_busy</span>
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tidak ada agenda yang sesuai</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Coba ubah kata kunci atau filter lainnya.</p>
+        </div>
+
+        <!-- 5. Pagination Sederhana -->
+        <nav aria-label="Navigasi halaman agenda" class="pt-4 flex flex-wrap items-center justify-between gap-2 border-t border-light-outline-variant">
+          <button type="button" disabled class="inline-flex items-center gap-1 px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-outline font-label text-label-sm cursor-not-allowed">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_left</span>
+            <span data-design-text-token="label-sm">Sebelumnya</span>
+          </button>
+          <div class="flex items-center gap-1.5">
+            <button type="button" aria-current="page" class="w-9 h-9 rounded bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">1</span>
+            </button>
+            <button type="button" class="w-9 h-9 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">2</span>
+            </button>
+            <button type="button" class="w-9 h-9 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">3</span>
+            </button>
+          </div>
+          <button type="button" class="inline-flex items-center gap-1 px-3 py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-sm">
+            <span data-design-text-token="label-sm">Berikutnya</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+          </button>
+        </nav>
+      </section>
+    </main>
+
+    <!-- Footer Lengkap Hijau Zamrud Tua (identik dengan Beranda Mobile) -->
+    <footer class="bg-emerald-brand text-on-emerald-brand px-4 py-10 flex flex-col gap-8">
+      <div class="flex flex-col gap-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-md bg-on-emerald-brand/15 flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg text-on-emerald-brand" aria-hidden="true">school</span>
+          </div>
+          <span class="font-title text-title-md text-on-emerald-brand" data-design-text-token="title-md">Universitas Islam Nusantara</span>
+        </div>
+        <p class="font-body text-body-sm text-on-emerald-brand/85 text-balance" data-design-text-token="body-sm">
+          Perguruan tinggi Islam modern yang mengintegrasikan keunggulan akademik, riset ilmiah, dan pembinaan akhlak mulia.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <h3 class="font-title text-title-md text-on-emerald-brand" data-design-text-token="title-md">Kontak &amp; Alamat</h3>
+        <p class="font-body text-body-sm text-on-emerald-brand/85" data-design-text-token="body-sm">Jl. Soekarno-Hatta No. 530, Buahbatu, Bandung 40286</p>
+        <p class="font-body text-body-sm text-on-emerald-brand/85" data-design-text-token="body-sm">info@uin-nusantara.ac.id • (022) 7509-655</p>
+      </div>
+
+      <div class="flex items-center gap-3">
+        <a href="#instagram" aria-label="Instagram" class="w-9 h-9 rounded-full bg-on-emerald-brand/15 flex items-center justify-center">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5a4.25 4.25 0 0 0 4.25 4.25h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5a4.25 4.25 0 0 0-4.25-4.25h-8.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm5.25-2.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"></path></svg>
+        </a>
+        <a href="#youtube" aria-label="YouTube" class="w-9 h-9 rounded-full bg-on-emerald-brand/15 flex items-center justify-center">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.94C17.93 4.8 12 4.8 12 4.8s-5.93 0-7.64.45A2.75 2.75 0 0 0 2.42 7.2 28.7 28.7 0 0 0 2 12a28.7 28.7 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.94c1.71.45 7.64.45 7.64.45s5.93 0 7.64-.45a2.75 2.75 0 0 0 1.94-1.94A28.7 28.7 0 0 0 22 12a28.7 28.7 0 0 0-.42-4.81ZM10 15.2V8.8l5.5 3.2-5.5 3.2Z"></path></svg>
+        </a>
+        <a href="#linkedin" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-on-emerald-brand/15 flex items-center justify-center">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14Zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75ZM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68Zm1.39 9.94v-8.37H5.5v8.37h2.77Z"></path></svg>
+        </a>
+      </div>
+
+      <div class="pt-4 border-t border-on-emerald-brand/20">
+        <p class="font-body text-body-sm text-on-emerald-brand/80" data-design-text-token="body-sm">2026 Universitas Islam Nusantara</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-btn');
+      var nav = document.getElementById('mobile-nav');
+      if (btn && nav) {
+        btn.addEventListener('click', function () {
+          var isHidden = nav.hasAttribute('hidden');
+          if (isHidden) {
+            nav.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            nav.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      var searchInput = document.getElementById('search-agenda');
+      var kategoriSelect = document.getElementById('filter-kategori');
+      var statusSelect = document.getElementById('filter-status');
+      var tanggalInput = document.getElementById('filter-tanggal');
+      var countEl = document.getElementById('agenda-count');
+      var emptyState = document.getElementById('empty-state');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.agenda-card'));
+
+      function applyFilters() {
+        var q = (searchInput.value || '').trim().toLowerCase();
+        var kat = kategoriSelect.value;
+        var st = statusSelect.value;
+        var tgl = tanggalInput.value;
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var matchSearch = !q || (card.getAttribute('data-search') || '').toLowerCase().indexOf(q) !== -1;
+          var matchKat = kat === 'Semua' || card.getAttribute('data-kategori') === kat;
+          var matchStatus = st === 'Semua' || card.getAttribute('data-status') === st;
+          var matchDate = !tgl || card.getAttribute('data-tanggal') === tgl;
+
+          if (matchSearch && matchKat && matchStatus && matchDate) {
+            card.removeAttribute('hidden');
+            visible += 1;
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+
+        countEl.textContent = 'Menampilkan ' + visible + ' agenda kajian';
+        if (visible === 0) {
+          emptyState.removeAttribute('hidden');
+        } else {
+          emptyState.setAttribute('hidden', '');
+        }
+      }
+
+      searchInput.addEventListener('input', applyFilters);
+      kategoriSelect.addEventListener('change', applyFilters);
+      statusSelect.addEventListener('change', applyFilters);
+      tanggalInput.addEventListener('change', applyFilters);
+    })();
+  </script>
+
+
+</body></html>

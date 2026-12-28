@@ -1,0 +1,277 @@
+{
+  "project": {
+    "name": "projects/12452270525448962974",
+    "title": "Portal Universitas Islam Nusantara - Project 6",
+    "visibility": "PRIVATE",
+    "projectType": "DESIGN_V2",
+    "createTime": "2026-12-28T08:45:25.815734Z",
+    "updateTime": "2026-12-28T10:18:33.583143Z",
+    "readTime": "2026-12-28T10:21:07.606006Z"
+  },
+  "designSystem": {
+    "name": "assets/canvas_node_node_12104725337081886380",
+    "displayName": "Universitas Islam Nusantara - Design System",
+    "status": "exported",
+    "files": [
+      "DESIGN.md",
+      "design-tokens.json",
+      "design-system.raw.json",
+      "tailwind.config.js",
+      "tokens.css",
+      "components/badge.html",
+      "components/button.html",
+      "components/card.html",
+      "components/typography.html"
+    ]
+  },
+  "screens": [
+    {
+      "order": 1,
+      "title": "Beranda Publik (Desktop)",
+      "targetFile": "screens/01-beranda-publik-desktop.html",
+      "screenResource": "projects/12452270525448962974/screens/node_11450411029784365433",
+      "htmlFileResource": "projects/12452270525448962974/files/node_11450411029784365433",
+      "deviceType": "DESKTOP",
+      "width": 1366,
+      "height": 5090,
+      "screenshotAvailableInApi": false,
+      "exportStatus": "exported_from_stitch_mcp",
+      "source": "stitch_mcp_download_file",
+      "bytes": 10121732,
+      "embeddedImages": 9
+    },
+    {
+      "order": 2,
+      "title": "Beranda Publik (Mobile)",
+      "targetFile": "screens/02-beranda-publik-mobile.html",
+      "screenResource": "projects/12452270525448962974/screens/node_13463274431926849063",
+      "htmlFileResource": "projects/12452270525448962974/files/node_13463274431926849063",
+      "deviceType": "MOBILE",
+      "width": 390,
+      "height": 7705,
+      "screenshotAvailableInApi": false,
+      "exportStatus": "exported_from_stitch_mcp",
+      "source": "stitch_mcp_download_file",
+      "bytes": 10106812,
+      "embeddedImages": 9
+    },
+    {
+      "order": 3,
+      "title": "Agenda Kajian & Jadwal Kegiatan (Desktop)",
+      "targetFile": "screens/03-agenda-kajian-desktop.html",
+      "screenResource": "projects/12452270525448962974/screens/node_14754962804958505904",
+      "htmlFileResource": "projects/12452270525448962974/files/node_14754962804958505904",
+      "deviceType": "DESKTOP",
+      "width": 1366,
+      "height": 1748,
+      "screenshotAvailableInApi": false,
+      "exportStatus": "exported_from_stitch_mcp",
+      "source": "stitch_mcp_download_file",
+      "bytes": 44728,
+      "embeddedImages": 0
+    },
+    {
+      "order": 4,
+      "title": "Agenda Kajian & Jadwal Kegiatan (Mobile)",
+      "targetFile": "screens/04-agenda-kajian-mobile.html",
+      "screenResource": "projects/12452270525448962974/screens/node_15239564163372949281",
+      "htmlFileResource": "projects/12452270525448962974/files/node_15239564163372949281",
+      "deviceType": "MOBILE",
+      "width": 390,
+      "height": 2796,
+      "screenshotAvailableInApi": false,
+      "exportStatus": "exported_from_stitch_mcp",
+      "source": "stitch_mcp_download_file",
+      "bytes": 35961,
+      "embeddedImages": 0
+    },
+    {
+      "order": 5,
+      "title": "Detail Agenda Kajian (Desktop)",
+      "targetFile": "screens/05-detail-agenda-kajian-desktop.html",
+      "screenResource": "projects/12452270525448962974/screens/node_14341824594071033010",
+      "htmlFileResource": "projects/12452270525448962974/files/node_14341824594071033010",
+      "deviceType": "DESKTOP",
+      "width": 1366,
+      "height": 1862,
+      "screenshotAvailableInApi": false,
+      "exportStatus": "exported_from_stitch_mcp",
+      "source": "stitch_mcp_download_file",
+      "bytes": 29515,
+      "embeddedImages": 0
+    },
+    {
+      "order": 6,
+      "title": "Detail Agenda Kajian (Mobile)",
+      "targetFile": "screens/06-detail-agenda-kajian-mobile.html",
+      "screenResource": "projects/12452270525448962974/screens/node_11436796402114435432",
+      "htmlFileResource": "projects/12452270525448962974/files/node_11436796402114435432",
+      "deviceType": "MOBILE",
+      "width": 390,
+      "height": 1999,
+      "screenshotAvailableInApi": false,
+      "exportStatus": "exported_from_stitch_mcp",
+      "source": "stitch_mcp_download_file",
+      "bytes": 23107,
+      "embeddedImages": 0
+    },
+    {
+      "order": 7,
+      "title": "Login Panel Admin",
+      "targetFile": "screens/07-login-panel-admin.html",
+      "screenResource": "projects/12452270525448962974/screens/node_15540103306947343202",
+      "htmlFileResource": "projects/12452270525448962974/files/node_15540103306947343202",
+      "deviceType": "DESKTOP",
+      "width": 1366,
+      "height": 1024,
+      "screenshotAvailableInApi": false,
+      "exportStatus": "exported_from_stitch_mcp",
+      "source": "stitch_mcp_download_file",
+      "bytes": 11916,
+      "embeddedImages": 0
+    },
+    {
+      "order": 8,
+      "title": "Dashboard CRUD Agenda Kajian",
+      "targetFile": "screens/08-dashboard-crud-agenda-kajian.html",
+      "screenResource": "projects/12452270525448962974/screens/node_15340924844767478864",
+      "htmlFileResource": "projects/12452270525448962974/files/node_15340924844767478864",
+      "deviceType": "DESKTOP",
+      "width": 1366,
+      "height": 1024,
+      "screenshotAvailableInApi": false,
+      "exportStatus": "exported_from_stitch_mcp",
+      "source": "stitch_mcp_download_file",
+      "bytes": 36743,
+      "embeddedImages": 0
+    },
+    {
+      "order": 9,
+      "title": "Modal Tambah / Edit Agenda Kajian",
+      "targetFile": "screens/09-modal-tambah-edit-agenda-kajian.html",
+      "screenResource": "projects/12452270525448962974/screens/node_962293085272910017",
+      "htmlFileResource": "projects/12452270525448962974/files/node_962293085272910017",
+      "deviceType": "DESKTOP",
+      "width": 1366,
+      "height": 1024,
+      "screenshotAvailableInApi": false,
+      "exportStatus": "exported_from_stitch_mcp",
+      "source": "stitch_mcp_download_file",
+      "bytes": 12853,
+      "embeddedImages": 0
+    }
+  ],
+  "thumbnailAsset": {
+    "fileResource": "projects/12452270525448962974/files/18016225562562995444",
+    "targetFile": "assets/project-thumbnail.png",
+    "exportStatus": "exported_from_stitch_mcp",
+    "source": "stitch_mcp_download_file",
+    "mimeType": "image/png",
+    "width": 2560,
+    "height": 1600,
+    "bytes": 141025
+  },
+  "lastError": null,
+  "extractedAssets": [
+    {
+      "file": "assets/campus-asset-01.jpg",
+      "bytes": 857611,
+      "mimeType": "image/jpeg",
+      "sha256Prefix": "b44eff81e525",
+      "foundIn": [
+        "01-beranda-publik-desktop.html",
+        "02-beranda-publik-mobile.html"
+      ],
+      "altText": "Gedung kampus dan masjid Universitas Islam Nusantara"
+    },
+    {
+      "file": "assets/campus-asset-02.jpg",
+      "bytes": 639192,
+      "mimeType": "image/jpeg",
+      "sha256Prefix": "efdf8d3f6f52",
+      "foundIn": [
+        "01-beranda-publik-desktop.html",
+        "02-beranda-publik-mobile.html"
+      ],
+      "altText": "Foto formal Rektor Universitas Islam Nusantara, Prof. Dr. KH. Ahmad Fauzan, M.Ag."
+    },
+    {
+      "file": "assets/campus-asset-03.jpg",
+      "bytes": 819236,
+      "mimeType": "image/jpeg",
+      "sha256Prefix": "4f18e6eb37f6",
+      "foundIn": [
+        "01-beranda-publik-desktop.html",
+        "02-beranda-publik-mobile.html"
+      ],
+      "altText": "Masjid Kampus Al-Hikmah"
+    },
+    {
+      "file": "assets/campus-asset-04.jpg",
+      "bytes": 891516,
+      "mimeType": "image/jpeg",
+      "sha256Prefix": "c2f1609a2014",
+      "foundIn": [
+        "01-beranda-publik-desktop.html",
+        "02-beranda-publik-mobile.html"
+      ],
+      "altText": "Perpustakaan Digital Universitas Islam Nusantara"
+    },
+    {
+      "file": "assets/campus-asset-05.jpg",
+      "bytes": 884937,
+      "mimeType": "image/jpeg",
+      "sha256Prefix": "473ee08fc8f0",
+      "foundIn": [
+        "01-beranda-publik-desktop.html",
+        "02-beranda-publik-mobile.html"
+      ],
+      "altText": "Laboratorium Terpadu Sains dan Informatika"
+    },
+    {
+      "file": "assets/campus-asset-06.jpg",
+      "bytes": 993886,
+      "mimeType": "image/jpeg",
+      "sha256Prefix": "949f1f033e36",
+      "foundIn": [
+        "01-beranda-publik-desktop.html",
+        "02-beranda-publik-mobile.html"
+      ],
+      "altText": "Asrama Mahasiswa Ma&#39;had Al-Jami&#39;ah"
+    },
+    {
+      "file": "assets/campus-asset-07.jpg",
+      "bytes": 892355,
+      "mimeType": "image/jpeg",
+      "sha256Prefix": "5cf8076205d9",
+      "foundIn": [
+        "01-beranda-publik-desktop.html",
+        "02-beranda-publik-mobile.html"
+      ],
+      "altText": "Wisuda Sarjana ke-24 Universitas Islam Nusantara"
+    },
+    {
+      "file": "assets/campus-asset-08.jpg",
+      "bytes": 778881,
+      "mimeType": "image/jpeg",
+      "sha256Prefix": "a6373caf02e7",
+      "foundIn": [
+        "01-beranda-publik-desktop.html",
+        "02-beranda-publik-mobile.html"
+      ],
+      "altText": "Tim Riset Mahasiswa Raih Hibah Nasional"
+    },
+    {
+      "file": "assets/campus-asset-09.jpg",
+      "bytes": 790109,
+      "mimeType": "image/jpeg",
+      "sha256Prefix": "750718861c11",
+      "foundIn": [
+        "01-beranda-publik-desktop.html",
+        "02-beranda-publik-mobile.html"
+      ],
+      "altText": "Simposium Internasional Pendidikan Islam"
+    }
+  ],
+  "exportNotes": "Seluruh 9 file HTML layar, thumbnail proyek (2560x1600 PNG), serta Design System dan 4 komponen HTML kanonik berhasil diunduh langsung dari server MCP Google Stitch secara berurutan (satu panggilan per giliran). 9 gambar unik berformat JPEG yang tertanam sebagai base64 di Beranda Publik (Desktop & Mobile) juga diekstrak ke design/assets/ sebagai file terpisah."
+}

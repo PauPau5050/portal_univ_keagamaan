@@ -1,0 +1,461 @@
+{
+  "tokens": {
+    "colors": [
+      {
+        "role": "background",
+        "foreground": "#F1F5F9",
+        "name": "Background",
+        "value": "#0F172A",
+        "id": "background",
+        "tones": [
+          "#F8FAFC",
+          "#0F172A"
+        ]
+      },
+      {
+        "value": "#94A3B8",
+        "tones": [
+          "#64748B",
+          "#94A3B8"
+        ],
+        "id": "outline",
+        "name": "Outline",
+        "role": "outline"
+      },
+      {
+        "role": "outline-variant",
+        "name": "Outline Variant",
+        "tones": [
+          "#CBD5E1",
+          "#334155"
+        ],
+        "value": "#334155",
+        "id": "outline-variant"
+      },
+      {
+        "foreground": "#003828",
+        "name": "Primary",
+        "role": "primary",
+        "id": "primary",
+        "tones": [
+          "#065F46",
+          "#8BD6B6"
+        ],
+        "value": "#8BD6B6"
+      },
+      {
+        "id": "primary-container",
+        "tones": [
+          "#D1FAE5",
+          "#065F46"
+        ],
+        "name": "Primary Container",
+        "foreground": "#D1FAE5",
+        "value": "#065F46",
+        "role": "primary-container"
+      },
+      {
+        "id": "secondary",
+        "role": "secondary",
+        "value": "#FFB77D",
+        "foreground": "#4D2600",
+        "tones": [
+          "#904D00",
+          "#FFB77D"
+        ],
+        "name": "Secondary"
+      },
+      {
+        "foreground": "#FFEDE3",
+        "tones": [
+          "#FFEDE3",
+          "#904D00"
+        ],
+        "value": "#904D00",
+        "name": "Secondary Container",
+        "id": "secondary-container",
+        "role": "secondary-container"
+      },
+      {
+        "tones": [
+          "#FFFFFF",
+          "#1E293B"
+        ],
+        "role": "surface",
+        "name": "Surface",
+        "value": "#1E293B",
+        "id": "surface",
+        "foreground": "#F8FAFC"
+      },
+      {
+        "id": "surface-container",
+        "tones": [
+          "#F1F5F9",
+          "#334155"
+        ],
+        "value": "#334155",
+        "role": "surface-container",
+        "name": "Surface Container"
+      },
+      {
+        "tones": [
+          "#E2E8F0",
+          "#475569"
+        ],
+        "id": "surface-container-high",
+        "value": "#475569",
+        "name": "Surface Container High",
+        "role": "surface-container-high"
+      },
+      {
+        "value": "#1E293B",
+        "role": "surface-container-low",
+        "id": "surface-container-low",
+        "tones": [
+          "#F8FAFC",
+          "#1E293B"
+        ],
+        "name": "Surface Container Low"
+      },
+      {
+        "role": "emerald-brand",
+        "value": "#065F46",
+        "foreground": "#FFFFFF",
+        "name": "Emerald Brand",
+        "id": "emerald-brand"
+      },
+      {
+        "name": "Error",
+        "id": "error",
+        "foreground": "#FFFFFF",
+        "role": "error",
+        "value": "#BA1A1A"
+      },
+      {
+        "value": "#047857",
+        "id": "success",
+        "role": "success",
+        "name": "Success",
+        "foreground": "#FFFFFF"
+      },
+      {
+        "role": "success-container",
+        "name": "Success Container",
+        "foreground": "#064E3B",
+        "value": "#D1FAE5",
+        "id": "success-container"
+      },
+      {
+        "name": "Warm Gold",
+        "value": "#D97706",
+        "role": "warm-gold",
+        "foreground": "#181C1A",
+        "id": "warm-gold"
+      },
+      {
+        "id": "warm-gold-soft",
+        "role": "warm-gold-soft",
+        "foreground": "#78350F",
+        "name": "Warm Gold Soft",
+        "value": "#FEF3C7"
+      },
+      {
+        "value": "#B45309",
+        "role": "warning",
+        "foreground": "#FFFFFF",
+        "id": "warning",
+        "name": "Warning"
+      },
+      {
+        "foreground": "#78350F",
+        "value": "#FEF3C7",
+        "id": "warning-container",
+        "role": "warning-container",
+        "name": "Warning Container"
+      }
+    ],
+    "type": [
+      {
+        "lineHeight": "27px",
+        "weight": 400,
+        "size": "17px",
+        "family": "Plus Jakarta Sans",
+        "name": "Body LG",
+        "letterSpacing": "0px",
+        "id": "body-lg"
+      },
+      {
+        "lineHeight": "24px",
+        "weight": 400,
+        "name": "Body MD",
+        "id": "body-md",
+        "letterSpacing": "0px",
+        "family": "Plus Jakarta Sans",
+        "size": "15px"
+      },
+      {
+        "weight": 400,
+        "name": "Body SM",
+        "lineHeight": "20px",
+        "size": "13px",
+        "id": "body-sm",
+        "letterSpacing": "0px",
+        "family": "Plus Jakarta Sans"
+      },
+      {
+        "letterSpacing": "-0.75px",
+        "lineHeight": "56px",
+        "family": "Plus Jakarta Sans",
+        "name": "Display LG",
+        "size": "48px",
+        "weight": 700,
+        "id": "display-lg"
+      },
+      {
+        "weight": 700,
+        "family": "Plus Jakarta Sans",
+        "name": "Headline LG",
+        "lineHeight": "42px",
+        "size": "34px",
+        "letterSpacing": "-0.4px",
+        "id": "headline-lg"
+      },
+      {
+        "letterSpacing": "-0.2px",
+        "weight": 700,
+        "name": "Headline MD",
+        "size": "24px",
+        "lineHeight": "32px",
+        "id": "headline-md",
+        "family": "Plus Jakarta Sans"
+      },
+      {
+        "name": "Label LG",
+        "size": "14px",
+        "letterSpacing": "0.1px",
+        "id": "label-lg",
+        "lineHeight": "20px",
+        "weight": 600,
+        "family": "Plus Jakarta Sans"
+      },
+      {
+        "letterSpacing": "0.2px",
+        "id": "label-sm",
+        "weight": 600,
+        "lineHeight": "16px",
+        "size": "12px",
+        "name": "Label SM",
+        "family": "Plus Jakarta Sans"
+      },
+      {
+        "size": "12px",
+        "family": "Fragment Mono",
+        "lineHeight": "18px",
+        "id": "mono-sm",
+        "name": "Mono SM",
+        "weight": 400,
+        "letterSpacing": "0px"
+      },
+      {
+        "size": "20px",
+        "family": "Plus Jakarta Sans",
+        "name": "Title LG",
+        "weight": 600,
+        "letterSpacing": "-0.1px",
+        "lineHeight": "28px",
+        "id": "title-lg"
+      },
+      {
+        "id": "title-md",
+        "size": "16px",
+        "family": "Plus Jakarta Sans",
+        "letterSpacing": "0px",
+        "weight": 600,
+        "name": "Title MD",
+        "lineHeight": "24px"
+      }
+    ],
+    "radius": [
+      {
+        "value": "8px",
+        "name": "DEFAULT",
+        "id": "DEFAULT"
+      },
+      {
+        "id": "full",
+        "value": "9999px",
+        "name": "full"
+      },
+      {
+        "value": "16px",
+        "name": "lg",
+        "id": "lg"
+      },
+      {
+        "id": "md",
+        "name": "md",
+        "value": "12px"
+      },
+      {
+        "id": "sm",
+        "name": "sm",
+        "value": "6px"
+      },
+      {
+        "value": "24px",
+        "name": "xl",
+        "id": "xl"
+      }
+    ],
+    "surface": {
+      "light": {
+        "foreground": "#0F172A",
+        "background": "#FFFFFF",
+        "surface": "#F1F5F9",
+        "outline": "#CBD5E1",
+        "onSurface": "#475569"
+      },
+      "dark": {
+        "onSurface": "#CBD5E1",
+        "outline": "#334155",
+        "background": "#1E293B",
+        "foreground": "#F8FAFC",
+        "surface": "#334155"
+      }
+    },
+    "spacing": [
+      {
+        "name": "gutter-lg",
+        "value": "24px",
+        "id": "gutter-lg"
+      },
+      {
+        "id": "gutter-md",
+        "value": "16px",
+        "name": "gutter-md"
+      },
+      {
+        "name": "gutter-sm",
+        "value": "8px",
+        "id": "gutter-sm"
+      },
+      {
+        "id": "gutter-xl",
+        "value": "32px",
+        "name": "gutter-xl"
+      },
+      {
+        "name": "gutter-xs",
+        "id": "gutter-xs",
+        "value": "4px"
+      },
+      {
+        "name": "page-margin",
+        "value": "24px",
+        "id": "page-margin"
+      },
+      {
+        "id": "section-lg",
+        "value": "72px",
+        "name": "section-lg"
+      },
+      {
+        "id": "section-sm",
+        "value": "48px",
+        "name": "section-sm"
+      }
+    ]
+  },
+  "source": "harness",
+  "identity": {
+    "voice": "- **Tone of voice**: Authoritative, warm, and scholarly in formal **Bahasa Indonesia** (*sopan, akademis, dan mengayomi*). Avoid slang or overly casual phrasing.\n- **Capitalisation**: Title case for navigation items, section headings, and proper academic names; sentence case for body copy and descriptions.\n- **Action labels**: Clear verb-first Indonesian CTAs (`Lihat Agenda Kajian`, `Pelajari Program`, `Lihat Semua Agenda`, `Login Admin`).\n- **Dates & numbers**: Indonesian standard date format (`15 Januari 2026`, `09.00 – 11.30 WIB`) with `tabular-nums` for schedules and academic announcements.",
+    "statement": "Modern, academic, and elegant Islamic university portal design system anchored in deep emerald green, warm gold, and crisp light surfaces.",
+    "name": "Universitas Islam Nusantara",
+    "description": "The **Universitas Islam Nusantara** design system balances academic authority with serene, modern Islamic elegance. Built for prospective students, current scholars, faculty, and the broader community, the interface feels trustworthy, welcoming, and dignified.\n\nWe pair a **Corporate / Modern** structural clarity with **Minimalist** breathing room: generous whitespace, crisp typographic hierarchy in Plus Jakarta Sans, deep emerald green (`#065F46`) for institutional identity, warm gold (`#D97706`) for high-priority academic calls to action, and clean light slate surfaces (`#F8FAFC` and `#FFFFFF`) for effortless reading."
+  },
+  "version": 1,
+  "components": [
+    {
+      "name": "Badge",
+      "category": "Feedback",
+      "id": "badge",
+      "variants": [
+        {
+          "name": "Numeric",
+          "html": "<div class=\"flex flex-wrap items-center gap-4\">\n      <!-- COMPONENT: badge-numeric -->\n      <span\n        data-component-id=\"badge-numeric\"\n        data-component-type=\"badge\"\n        data-component-variant=\"numeric\"\n        role=\"status\"\n        class=\"inline-flex items-center justify-center min-w-6 h-6 px-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums\"\n      >\n        <span data-design-text-token=\"label-sm\">4</span>\n      </span>\n    </div>"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-4\">\n      <!-- COMPONENT: badge-dot -->\n      <span\n        data-component-id=\"badge-dot\"\n        data-component-type=\"badge\"\n        data-component-variant=\"dot\"\n        role=\"status\"\n        aria-label=\"Sedang berlangsung\"\n        class=\"inline-block w-2.5 h-2.5 rounded-full bg-success\"\n      >\n      </span>\n    </div>",
+          "name": "Dot"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-3\">\n      <!-- COMPONENT: badge-status-upcoming -->\n      <span\n        data-component-id=\"badge-status-upcoming\"\n        data-component-type=\"badge\"\n        data-component-variant=\"warning\"\n        role=\"status\"\n        class=\"inline-flex items-center px-3 py-1 rounded-full bg-warm-gold-soft text-on-warm-gold-soft font-label text-label-sm\"\n      >\n        <span data-design-text-token=\"label-sm\">Mendatang</span>\n      </span>\n\n      <!-- COMPONENT: badge-status-live -->\n      <span\n        data-component-id=\"badge-status-live\"\n        data-component-type=\"badge\"\n        data-component-variant=\"success\"\n        role=\"status\"\n        class=\"inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm\"\n      >\n        <span class=\"w-1.5 h-1.5 rounded-full bg-success\" aria-hidden=\"true\"></span>\n        <span data-design-text-token=\"label-sm\">Berlangsung</span>\n      </span>\n\n      <!-- COMPONENT: badge-status-done -->\n      <span\n        data-component-id=\"badge-status-done\"\n        data-component-type=\"badge\"\n        data-component-variant=\"status\"\n        role=\"status\"\n        class=\"inline-flex items-center px-3 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm\"\n      >\n        <span data-design-text-token=\"label-sm\">Selesai</span>\n      </span>\n    </div>",
+          "name": "Status"
+        }
+      ],
+      "filePath": "components/badge.html"
+    },
+    {
+      "variants": [
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-6\">\n      <div class=\"flex flex-col items-start gap-1\">\n        <span class=\"font-label text-label-sm text-light-outline\">Emerald Primary</span>\n        <!-- COMPONENT: button-primary -->\n        <button\n          data-component-id=\"button-primary\"\n          data-component-type=\"button\"\n          data-component-variant=\"primary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-opacity duration-state-change ease-state-change\"\n        >\n          <span data-design-text-token=\"label-lg\">Login Admin</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-1\">\n        <span class=\"font-label text-label-sm text-light-outline\">Warm Gold CTA</span>\n        <!-- COMPONENT: button-accent -->\n        <button\n          data-component-id=\"button-accent\"\n          data-component-type=\"button\"\n          data-component-variant=\"secondary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-warm-gold text-on-warm-gold font-label text-label-lg hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-gold focus-visible:ring-offset-2 transition-opacity duration-state-change ease-state-change\"\n        >\n          <span data-design-text-token=\"label-lg\">Lihat Agenda Kajian</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-1\">\n        <span class=\"font-label text-label-sm text-light-outline\">Disabled</span>\n        <!-- COMPONENT: button-primary-disabled -->\n        <button\n          data-component-id=\"button-primary-disabled\"\n          data-component-type=\"button\"\n          data-component-variant=\"primary\"\n          type=\"button\"\n          disabled\n          class=\"inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-surface-container-high text-light-outline font-label text-label-lg cursor-not-allowed\"\n        >\n          <span data-design-text-token=\"label-lg\">Tutup</span>\n        </button>\n      </div>\n    </div>",
+          "name": "Primary"
+        },
+        {
+          "name": "Icon",
+          "html": "<div class=\"flex flex-wrap items-center gap-4\">\n      <!-- COMPONENT: button-icon -->\n      <button\n        data-component-id=\"button-icon\"\n        data-component-type=\"button\"\n        data-component-variant=\"icon\"\n        type=\"button\"\n        aria-label=\"Buka menu navigasi\"\n        class=\"inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change ease-state-change\"\n      >\n        <span class=\"material-symbols-outlined text-title-lg\" aria-hidden=\"true\">menu</span>\n      </button>\n    </div>"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-4\">\n      <!-- COMPONENT: button-with-icon -->\n      <button\n        data-component-id=\"button-with-icon\"\n        data-component-type=\"button\"\n        data-component-variant=\"with-icon\"\n        type=\"button\"\n        class=\"inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded border border-light-primary text-light-primary bg-light-surface font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change\"\n      >\n        <span class=\"material-symbols-outlined text-title-md\" aria-hidden=\"true\">calendar_month</span>\n        <span data-design-text-token=\"label-lg\">Lihat Semua Agenda</span>\n      </button>\n    </div>",
+          "name": "With Icon"
+        }
+      ],
+      "filePath": "components/button.html",
+      "id": "button",
+      "name": "Button",
+      "category": "Actions"
+    },
+    {
+      "name": "Card",
+      "category": "Containment",
+      "filePath": "components/card.html",
+      "variants": [
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\">\n      <!-- COMPONENT: card-elevated -->\n      <article\n        data-component-id=\"card-elevated\"\n        data-component-type=\"card\"\n        data-component-variant=\"elevated\"\n        class=\"bg-light-surface border border-light-outline-variant rounded-lg p-6 flex flex-col gap-4\"\n      >\n        <header class=\"flex flex-col gap-1\">\n          <h3 class=\"font-title text-title-lg text-light-on-surface\" data-design-text-token=\"title-lg\">Pendidikan Agama Islam</h3>\n          <p class=\"font-body text-body-sm text-light-on-surface-variant\" data-design-text-token=\"body-sm\">Fakultas Tarbiyah &amp; Keguruan</p>\n        </header>\n        <div>\n          <p class=\"font-body text-body-md text-light-on-surface-variant\" data-design-text-token=\"body-md\">\n            Mencetak pendidik profesional yang menguasai ilmu keislaman dan pedagogi modern.\n          </p>\n        </div>\n      </article>\n    </div>",
+          "name": "Elevated"
+        },
+        {
+          "name": "Action",
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\">\n      <!-- COMPONENT: card-action -->\n      <article\n        data-component-id=\"card-action\"\n        data-component-type=\"card\"\n        data-component-variant=\"action\"\n        class=\"bg-light-surface border border-light-outline-variant rounded-lg p-6 flex flex-col justify-between gap-4\"\n      >\n        <div class=\"flex flex-col gap-3\">\n          <header class=\"flex flex-col gap-1\">\n            <h3 class=\"font-title text-title-lg text-light-on-surface\" data-design-text-token=\"title-lg\">Kajian Tafsir Al-Misbah</h3>\n            <p class=\"font-body text-body-sm text-light-on-surface-variant\" data-design-text-token=\"body-sm\">Masjid Kampus Al-Hikmah</p>\n          </header>\n          <div>\n            <p class=\"font-body text-body-md text-light-on-surface-variant\" data-design-text-token=\"body-md\">\n              Kajian rutin mingguan membahas relevansi nilai Al-Qur'an dalam kehidupan akademik.\n            </p>\n          </div>\n        </div>\n        <footer class=\"pt-3 border-t border-light-outline-variant flex items-center justify-between\">\n          <a href=\"#detail\" class=\"inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline\" data-design-text-token=\"label-lg\">\n            <span>Detail Program</span>\n            <span class=\"material-symbols-outlined text-title-md\" aria-hidden=\"true\">arrow_forward</span>\n          </a>\n        </footer>\n      </article>\n    </div>"
+        },
+        {
+          "name": "Interactive",
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\">\n      <!-- COMPONENT: card-interactive -->\n      <a\n        href=\"#berita\"\n        data-component-id=\"card-interactive\"\n        data-component-type=\"card\"\n        data-component-variant=\"interactive\"\n        class=\"group bg-light-surface border border-light-outline-variant rounded-lg overflow-hidden flex flex-col hover:border-light-primary transition-colors duration-state-change ease-state-change\"\n      >\n        <div class=\"p-6 flex flex-col gap-2\">\n          <header class=\"flex flex-col gap-1\">\n            <h3 class=\"font-title text-title-lg text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change\" data-design-text-token=\"title-lg\">Berita Kampus Terkini</h3>\n            <p class=\"font-body text-body-sm text-light-outline\" data-design-text-token=\"body-sm\">28 Desember 2026</p>\n          </header>\n          <div>\n            <p class=\"font-body text-body-md text-light-on-surface-variant\" data-design-text-token=\"body-md\">Klik kartu ini untuk membaca liputan lengkap kegiatan akademik.</p>\n          </div>\n        </div>\n      </a>\n\n      <!-- COMPONENT: card-interactive-2 -->\n      <div\n        role=\"button\"\n        tabindex=\"0\"\n        data-component-id=\"card-interactive-2\"\n        data-component-type=\"card\"\n        data-component-variant=\"interactive\"\n        class=\"bg-light-surface border border-light-outline-variant rounded-lg p-6 flex flex-col gap-2 hover:border-light-primary transition-colors duration-state-change ease-state-change cursor-pointer\"\n      >\n        <header class=\"flex flex-col gap-1\">\n          <h3 class=\"font-title text-title-lg text-light-on-surface\" data-design-text-token=\"title-lg\">Pengumuman Akademik</h3>\n          <p class=\"font-body text-body-sm text-light-outline\" data-design-text-token=\"body-sm\">Biro Administrasi Akademik</p>\n        </header>\n        <div>\n          <p class=\"font-body text-body-md text-light-on-surface-variant\" data-design-text-token=\"body-md\">Jadwal registrasi ulang semester genap tahun akademik 2026/2027.</p>\n        </div>\n      </div>\n    </div>"
+        }
+      ],
+      "id": "card"
+    },
+    {
+      "category": "Components",
+      "id": "typography",
+      "variants": [
+        {
+          "html": "<div class=\"flex flex-col gap-4\">\n      <!-- COMPONENT: typography-display -->\n      <h1\n        data-component-id=\"typography-display\"\n        data-component-type=\"typography\"\n        data-component-variant=\"display\"\n        data-design-text-token=\"display-lg\"\n        class=\"font-display text-display-lg text-light-on-surface\"\n      >Membangun Generasi Unggul, Berakhlak, dan Berwawasan Global</h1>\n    </div>",
+          "name": "Display"
+        },
+        {
+          "name": "Body",
+          "html": "<div class=\"flex flex-col gap-4 max-w-prose\">\n      <!-- COMPONENT: typography-body -->\n      <p\n        data-component-id=\"typography-body\"\n        data-component-type=\"typography\"\n        data-component-variant=\"body\"\n        data-design-text-token=\"body-md\"\n        class=\"font-body text-body-md text-light-on-surface-variant\"\n      >Universitas Islam Nusantara berkomitmen memadukan keunggulan riset ilmiah modern dengan nilai-nilai luhur keislaman yang rahmatan lil 'alamin.</p>\n    </div>"
+        },
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-4\">\n      <!-- COMPONENT: typography-label -->\n      <span\n        data-component-id=\"typography-label\"\n        data-component-type=\"typography\"\n        data-component-variant=\"label\"\n        data-design-text-token=\"label-lg\"\n        class=\"font-label text-label-lg text-light-primary\"\n      >Program Studi</span>\n    </div>",
+          "name": "Label"
+        }
+      ],
+      "name": "Typography",
+      "filePath": "components/typography.html"
+    }
+  ],
+  "isGeneratingComponents": false,
+  "designMd": "---\nname: \"Universitas Islam Nusantara\"\ndescription: \"Modern, academic, and elegant Islamic university portal design system anchored in deep emerald green, warm gold, and crisp light surfaces.\"\n---\n\n## Overview\n\nThe **Universitas Islam Nusantara** design system balances academic authority with serene, modern Islamic elegance. Built for prospective students, current scholars, faculty, and the broader community, the interface feels trustworthy, welcoming, and dignified.\n\nWe pair a **Corporate / Modern** structural clarity with **Minimalist** breathing room: generous whitespace, crisp typographic hierarchy in Plus Jakarta Sans, deep emerald green (`#065F46`) for institutional identity, warm gold (`#D97706`) for high-priority academic calls to action, and clean light slate surfaces (`#F8FAFC` and `#FFFFFF`) for effortless reading.\n\n## Colors\n\nThe palette pairs deep emerald green (`#065F46`) as the primary institutional anchor with warm gold (`#D97706`) as a focused accent for key calls to action and spiritual/academic highlights. Neutral surfaces use pure white and cool light slate (`#F8FAFC`) to keep long-form academic content legible.\n\n- **Emerald Brand (`#065F46`)**: Used for primary navigation accents, institutional headers, primary buttons, and the full-bleed footer.\n- **Warm Gold (`#D97706`)**: Reserved for primary hero CTAs, category highlights, and key status accents. Paired with dark ink (`#181C1A`) or deep bronze (`#2F1500`) when used as a button fill to guarantee crisp WCAG AA contrast.\n- **Surfaces**: Pure white (`#FFFFFF`) for cards and elevated blocks over a light slate canvas (`#F8FAFC`).\n\n```yaml\ncolors:\n  emerald-brand: \"#065F46\"\n  on-emerald-brand: \"#FFFFFF\"\n  warm-gold: \"#D97706\"\n  on-warm-gold: \"#181C1A\"\n  warm-gold-soft: \"#FEF3C7\"\n  on-warm-gold-soft: \"#78350F\"\n  success: \"#047857\"\n  on-success: \"#FFFFFF\"\n  success-container: \"#D1FAE5\"\n  on-success-container: \"#064E3B\"\n  warning: \"#B45309\"\n  on-warning: \"#FFFFFF\"\n  warning-container: \"#FEF3C7\"\n  on-warning-container: \"#78350F\"\n  error: \"#BA1A1A\"\n  on-error: \"#FFFFFF\"\n  light:\n    primary: \"#065F46\"\n    on-primary: \"#FFFFFF\"\n    primary-container: \"#D1FAE5\"\n    on-primary-container: \"#064E3B\"\n    secondary: \"#904D00\"\n    on-secondary: \"#FFFFFF\"\n    secondary-container: \"#FFEDE3\"\n    on-secondary-container: \"#4D2600\"\n    background: \"#F8FAFC\"\n    on-background: \"#0F172A\"\n    surface: \"#FFFFFF\"\n    on-surface: \"#0F172A\"\n    surface-container-low: \"#F8FAFC\"\n    surface-container: \"#F1F5F9\"\n    surface-container-high: \"#E2E8F0\"\n    on-surface-variant: \"#475569\"\n    outline: \"#64748B\"\n    outline-variant: \"#CBD5E1\"\n  dark:\n    primary: \"#8BD6B6\"\n    on-primary: \"#003828\"\n    primary-container: \"#065F46\"\n    on-primary-container: \"#D1FAE5\"\n    secondary: \"#FFB77D\"\n    on-secondary: \"#4D2600\"\n    secondary-container: \"#904D00\"\n    on-secondary-container: \"#FFEDE3\"\n    background: \"#0F172A\"\n    on-background: \"#F1F5F9\"\n    surface: \"#1E293B\"\n    on-surface: \"#F8FAFC\"\n    surface-container-low: \"#1E293B\"\n    surface-container: \"#334155\"\n    surface-container-high: \"#475569\"\n    on-surface-variant: \"#CBD5E1\"\n    outline: \"#94A3B8\"\n    outline-variant: \"#334155\"\n```\n\n## Typography\n\nAll display, headline, and body text uses **Plus Jakarta Sans** for geometric warmth, crisp Indonesian diacritic clarity, and strong academic legibility. Technical metadata and timestamps can pair with **Fragment Mono** where tabular precision is helpful.\n\n```yaml\ntypography:\n  display-lg:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 48px\n    fontWeight: 700\n    lineHeight: 56px\n    letterSpacing: -0.75px\n  display-lg-mobile:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 32px\n    fontWeight: 700\n    lineHeight: 40px\n    letterSpacing: -0.5px\n  headline-lg:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 34px\n    fontWeight: 700\n    lineHeight: 42px\n    letterSpacing: -0.4px\n  headline-lg-mobile:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 26px\n    fontWeight: 700\n    lineHeight: 34px\n    letterSpacing: -0.25px\n  headline-md:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 24px\n    fontWeight: 700\n    lineHeight: 32px\n    letterSpacing: -0.2px\n  title-lg:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 20px\n    fontWeight: 600\n    lineHeight: 28px\n    letterSpacing: -0.1px\n  title-md:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 16px\n    fontWeight: 600\n    lineHeight: 24px\n    letterSpacing: 0px\n  body-lg:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 17px\n    fontWeight: 400\n    lineHeight: 27px\n    letterSpacing: 0px\n  body-md:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 15px\n    fontWeight: 400\n    lineHeight: 24px\n    letterSpacing: 0px\n  body-sm:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 13px\n    fontWeight: 400\n    lineHeight: 20px\n    letterSpacing: 0px\n  label-lg:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 14px\n    fontWeight: 600\n    lineHeight: 20px\n    letterSpacing: 0.1px\n  label-sm:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 12px\n    fontWeight: 600\n    lineHeight: 16px\n    letterSpacing: 0.2px\n  mono-sm:\n    fontFamily: \"Fragment Mono\"\n    fontSize: 12px\n    fontWeight: 400\n    lineHeight: 18px\n    letterSpacing: 0px\n```\n\n## Layout & Spacing\n\nThe portal uses a **Fixed-Max-Width Grid** on desktop (`max-w-7xl` / 1280px centered inside 1366px viewports) and a **Fluid Single-Column Grid** on mobile (360px–390px) with 16px horizontal page margins. All spacing follows a strict 4px/8px base rhythm, keeping internal component padding distinct from section-level vertical rhythm.\n\n```yaml\nspacing:\n  gutter-xs: 4px\n  gutter-sm: 8px\n  gutter-md: 16px\n  gutter-lg: 24px\n  gutter-xl: 32px\n  section-sm: 48px\n  section-lg: 72px\n  page-margin: 24px\n```\n\n## Elevation & Depth\n\nHierarchy relies on **Tonal Layers** and **Low-Contrast Outlines** rather than heavy drop shadows. Primary cards sit on pure white (`surface`) against a light slate section background (`surface-container-low`), framed by subtle 1px borders (`outline-variant`). Interactive cards lift gently on hover with a soft ambient tint, while sticky navigation uses a crisp solid white surface with a bottom hairline border.\n\n## Shapes\n\nCorners are softly rounded to feel approachable and modern without losing academic rigor. Badges and status pills use `full`, buttons and inputs use `DEFAULT` or `md`, and content cards use `lg` or `xl`.\n\n```yaml\nrounded:\n  sm: 6px\n  DEFAULT: 8px\n  md: 12px\n  lg: 16px\n  xl: 24px\n  full: 9999px\n```\n\n## Motion & Micro-interaction\n\nTransitions are calm, purposeful, and restrained. Hover states and button presses respond within 150ms using `ease-out`, while card lifts and drawer panels decelerate smoothly over 250ms. No decorative looping animations are used, and `prefers-reduced-motion` is respected.\n\n```yaml\nmotion:\n  state-change:\n    duration: 150ms\n    delay: 0ms\n    timingFunction: ease-out\n  surface-enter:\n    duration: 250ms\n    delay: 0ms\n    timingFunction: cubic-bezier(0.2, 0, 0, 1)\n  surface-exit:\n    duration: 150ms\n    delay: 0ms\n    timingFunction: cubic-bezier(0.3, 0, 1, 1)\n```\n\n## Voice & Content Strategy\n\n- **Tone of voice**: Authoritative, warm, and scholarly in formal **Bahasa Indonesia** (*sopan, akademis, dan mengayomi*). Avoid slang or overly casual phrasing.\n- **Capitalisation**: Title case for navigation items, section headings, and proper academic names; sentence case for body copy and descriptions.\n- **Action labels**: Clear verb-first Indonesian CTAs (`Lihat Agenda Kajian`, `Pelajari Program`, `Lihat Semua Agenda`, `Login Admin`).\n- **Dates & numbers**: Indonesian standard date format (`15 Januari 2026`, `09.00 – 11.30 WIB`) with `tabular-nums` for schedules and academic announcements.\n\n## Components\n\nComponent implementations live as individual HTML sticker sheet files in\n`components/`. Each file contains the canonical, styled HTML components with\n`<!-- COMPONENT: name -->` comment markers. Read each file before use.\n\n- **Badge** → `@components/badge.html` — `badge-numeric`, `badge-dot`\n- **Button** → `@components/button.html` — `button-primary`, `button-icon`, `button-with-icon`\n- **Card** → `@components/card.html` — `card-elevated`, `card-action`, `card-interactive`, `card-interactive-2`\n- **Typography** → `@components/typography.html` — `typography-display`, `typography-body`, `typography-label`\n"
+}
