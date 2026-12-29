@@ -58,7 +58,7 @@ class PortalAndAgendaTest extends TestCase
             ->assertSee($match->title)
             ->assertSee($other->title);
 
-        $this->get(route('agenda.index', ['q' => 'Ekonomi Syariah']))
+        $this->get(route('agenda.index', ['q' => 'ekonomi syariah']))
             ->assertOk()
             ->assertSee($match->title)
             ->assertDontSee($other->title);

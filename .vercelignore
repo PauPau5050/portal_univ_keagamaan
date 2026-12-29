@@ -1,0 +1,22 @@
+# Dependensi & environment lokal (dibangun ulang di Vercel)
+/vendor
+/node_modules
+.env
+.env.*
+!.env.example
+
+# File repositori, dokumen, desain, dan pengujian yang tidak diperlukan saat deploy
+.git
+.github
+docs
+design
+tests
+phpunit.xml
+AGENTS.md
+CLAUDE.md
+README.md
+database/*.sqlite*
+storage/logs/*.log
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/views/*

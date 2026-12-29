@@ -125,11 +125,12 @@ class ReligiousEvent extends Model
     {
         return $query
             ->when($filters['q'] ?? null, function ($q, $keyword) {
-                $like = '%'.trim($keyword).'%';
-                $q->where(function ($sub) use ($like) {
-                    $sub->where('title', 'like', $like)
-                        ->orWhere('speaker', 'like', $like)
-                        ->orWhere('location', 'like', $like);
+                $pattern = '%'.mb_strtolower(trim($keyword)).'%';
+                $q->where(function ($sub) use ($pattern) {
+                    // Gunakan LOWER(...) agar pencarian tetap case-insensitive di MySQL, PostgreSQL, dan SQLite.
+                    $sub->whereRaw('LOWER(title) LIKE ?', [$pattern])
+                        ->orWhereRaw('LOWER(speaker) LIKE ?', [$pattern])
+                        ->orWhereRaw('LOWER(location) LIKE ?', [$pattern]);
                 });
             })
             ->when($filters['category'] ?? null, fn ($q, $category) => $q->where('category', $category))
